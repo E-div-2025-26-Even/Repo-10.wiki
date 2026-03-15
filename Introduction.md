@@ -14,7 +14,7 @@ The objective of this project is to design a **Smart Baby Cradle** that improves
 |------|------|------|------|
 | 1 | Tirthesh Pachore | 01fe25bcs361 | 502 |
 | 2 | Aryan Raj | 01fe25bcs362 | 503 |
-| 3 | Nikhil Ganachari | 01fe25bcs314 | 563 |
+| 3 | Nikhil Ganachari | 01fe25bcs314 | 562 |
 | 4 | Naukhez Gudgeri | 01fe25bcs224 | 535 |
 
 ---
