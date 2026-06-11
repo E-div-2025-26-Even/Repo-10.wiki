@@ -1,27 +1,122 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Sustainability Analysis</h1><h2>1. Objective</h2><p>The objective of the sustainability analysis is to evaluate the environmental impact of the materials used in the Smart Baby Monitoring and Safety Cradle and identify opportunities for reducing embodied energy through alternative material selection.</p><hr><h1>2. Embodied Energy Assessment</h1><p>Embodied energy is defined as the total energy consumed during the extraction, processing, manufacturing, transportation, and installation of a material. Lower embodied energy indicates a more sustainable product.</p><h2>Materials Used in the Prototype</h2>
-Material | Quantity | Volume (m³) | Unit Embodied Energy (MJ/m³) | Total Embodied Energy (MJ)
--- | -- | -- | -- | --
-Acrylic Sheet | 1 | 0.016753 | 117 | 1.9601
-Stud (8 mm) | 2 | 0.00003024 | 150 | 0.0045
-Foam Sheet | 1 | 0.002961 | 180 | 0.5324
-Nylon Rod | 1 | 0.00006072 | 200 | 0.0060
-Nut and Bolt Assembly | 30 | 4.254 × 10⁻⁵ | 240 | 0.0128
+# Sustainability Analysis
 
-<h3>Total Power Consumption</h3><p>[<br>P = V \times I<br>]</p><p>ESP32:</p><p>[<br>P_{ESP32}=5\times0.25=1.25W<br>]</p><p>IR Sensor:</p><p>[<br>P_{IR}=5\times0.02=0.10W<br>]</p><p>DHT11:</p><p>[<br>P_{DHT11}=5\times0.0025=0.0125W<br>]</p><p>Wi-Fi Communication:</p><p>[<br>P_{WiFi}=5\times0.30=1.50W<br>]</p><p>DC Motor:</p><p>[<br>P_{Motor}=12\times0.50=6W<br>]</p><p>Total Power:</p><p>[<br>P_{Total}=1.25+0.10+0.0125+1.50+6<br>]</p><p>[<br>P_{Total}=8.86W<br>]</p><p>Therefore,</p><p><strong>Total Power Consumption ≈ 9 W</strong></p><p>This demonstrates that the system is energy-efficient and suitable for continuous operation.</p><hr><h1>5. Sustainability Justification</h1><h2>Environmental Sustainability</h2><ul><li><p>Acrylic sheets are reusable and recyclable.</p></li><li><p>Aluminum components can be recycled multiple times.</p></li><li><p>Low power consumption reduces energy demand.</p></li><li><p>Minimal material wastage during fabrication.</p></li><li><p>Four-bar linkage mechanism provides efficient motion transfer.</p></li></ul><h2>Economic Sustainability</h2><ul><li><p>Low-cost sensors and controller.</p></li><li><p>Affordable manufacturing process.</p></li><li><p>Reduced maintenance requirements.</p></li><li><p>Readily available materials.</p></li></ul><h2>Social Sustainability</h2><ul><li><p>Enhances infant comfort and safety.</p></li><li><p>Provides remote monitoring through Telegram notifications.</p></li><li><p>Reduces caregiver workload.</p></li><li><p>Supports smart-home healthcare applications.</p></li></ul><hr><h1>6. Material Selection Justification</h1><h2>Acrylic Sheet</h2><p>Acrylic sheet was selected because of:</p><ul><li><p>Lightweight structure.</p></li><li><p>High strength-to-weight ratio.</p></li><li><p>Ease of cutting and fabrication.</p></li><li><p>Good dimensional stability.</p></li><li><p>Recyclability.</p></li><li><p>Low maintenance requirements.</p></li></ul><h2>Aluminum C Channel</h2><ul><li><p>Lightweight.</p></li><li><p>Corrosion resistant.</p></li><li><p>Recyclable.</p></li><li><p>High structural strength.</p></li></ul><h2>Nylon Rod</h2><ul><li><p>Low friction.</p></li><li><p>Good wear resistance.</p></li><li><p>Lightweight.</p></li><li><p>Suitable for moving joints.</p></li></ul><h2>Foam Sheet</h2><ul><li><p>Soft cushioning for infant comfort.</p></li><li><p>Lightweight.</p></li><li><p>Easily replaceable.</p></li></ul><hr><h1>7. Conclusion</h1><p>The sustainability assessment of the Smart Baby Monitoring and Safety Cradle indicates that the current design possesses a total embodied energy of <strong>2.5159 MJ</strong> and consumes approximately <strong>9 W</strong> of electrical power during operation. By replacing selected materials with environmentally friendly alternatives such as recycled plastic, cork board, and recycled aluminum, the embodied energy can be reduced by approximately <strong>34%</strong>, improving the environmental performance of the product. The design successfully satisfies environmental, economic, and social sustainability requirements while maintaining functionality, safety, and cost-effectiveness.</p></body></html><!--EndFragment-->
-</body>
-</html><html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Sustainability Analysis</h1><h2>1. Objective</h2><p>The objective of the sustainability analysis is to evaluate the environmental impact of the materials used in the Smart Baby Monitoring and Safety Cradle and identify opportunities for reducing embodied energy through alternative material selection.</p><hr><h1>2. Embodied Energy Assessment</h1><p>Embodied energy is defined as the total energy consumed during the extraction, processing, manufacturing, transportation, and installation of a material. Lower embodied energy indicates a more sustainable product.</p><h2>Materials Used in the Prototype</h2>
-Material | Quantity | Volume (m³) | Unit Embodied Energy (MJ/m³) | Total Embodied Energy (MJ)
--- | -- | -- | -- | --
-Acrylic Sheet | 1 | 0.016753 | 117 | 1.9601
-Stud (8 mm) | 2 | 0.00003024 | 150 | 0.0045
-Foam Sheet | 1 | 0.002961 | 180 | 0.5324
-Nylon Rod | 1 | 0.00006072 | 200 | 0.0060
-Nut and Bolt Assembly | 30 | 4.254 × 10⁻⁵ | 240 | 0.0128
+## 1. Embodied Energy Calculation
 
-<h3>Total Power Consumption</h3><p>[<br>P = V \times I<br>]</p><p>ESP32:</p><p>[<br>P_{ESP32}=5\times0.25=1.25W<br>]</p><p>IR Sensor:</p><p>[<br>P_{IR}=5\times0.02=0.10W<br>]</p><p>DHT11:</p><p>[<br>P_{DHT11}=5\times0.0025=0.0125W<br>]</p><p>Wi-Fi Communication:</p><p>[<br>P_{WiFi}=5\times0.30=1.50W<br>]</p><p>DC Motor:</p><p>[<br>P_{Motor}=12\times0.50=6W<br>]</p><p>Total Power:</p><p>[<br>P_{Total}=1.25+0.10+0.0125+1.50+6<br>]</p><p>[<br>P_{Total}=8.86W<br>]</p><p>Therefore,</p><p><strong>Total Power Consumption ≈ 9 W</strong></p><p>This demonstrates that the system is energy-efficient and suitable for continuous operation.</p><hr><h1>5. Sustainability Justification</h1><h2>Environmental Sustainability</h2><ul><li><p>Acrylic sheets are reusable and recyclable.</p></li><li><p>Aluminum components can be recycled multiple times.</p></li><li><p>Low power consumption reduces energy demand.</p></li><li><p>Minimal material wastage during fabrication.</p></li><li><p>Four-bar linkage mechanism provides efficient motion transfer.</p></li></ul><h2>Economic Sustainability</h2><ul><li><p>Low-cost sensors and controller.</p></li><li><p>Affordable manufacturing process.</p></li><li><p>Reduced maintenance requirements.</p></li><li><p>Readily available materials.</p></li></ul><h2>Social Sustainability</h2><ul><li><p>Enhances infant comfort and safety.</p></li><li><p>Provides remote monitoring through Telegram notifications.</p></li><li><p>Reduces caregiver workload.</p></li><li><p>Supports smart-home healthcare applications.</p></li></ul><hr><h1>6. Material Selection Justification</h1><h2>Acrylic Sheet</h2><p>Acrylic sheet was selected because of:</p><ul><li><p>Lightweight structure.</p></li><li><p>High strength-to-weight ratio.</p></li><li><p>Ease of cutting and fabrication.</p></li><li><p>Good dimensional stability.</p></li><li><p>Recyclability.</p></li><li><p>Low maintenance requirements.</p></li></ul><h2>Aluminum C Channel</h2><ul><li><p>Lightweight.</p></li><li><p>Corrosion resistant.</p></li><li><p>Recyclable.</p></li><li><p>High structural strength.</p></li></ul><h2>Nylon Rod</h2><ul><li><p>Low friction.</p></li><li><p>Good wear resistance.</p></li><li><p>Lightweight.</p></li><li><p>Suitable for moving joints.</p></li></ul><h2>Foam Sheet</h2><ul><li><p>Soft cushioning for infant comfort.</p></li><li><p>Lightweight.</p></li><li><p>Easily replaceable.</p></li></ul><hr><h1>7. Conclusion</h1><p>The sustainability assessment of the Smart Baby Monitoring and Safety Cradle indicates that the current design possesses a total embodied energy of <strong>2.5159 MJ</strong> and consumes approximately <strong>9 W</strong> of electrical power during operation. By replacing selected materials with environmentally friendly alternatives such as recycled plastic, cork board, and recycled aluminum, the embodied energy can be reduced by approximately <strong>34%</strong>, improving the environmental performance of the product. The design successfully satisfies environmental, economic, and social sustainability requirements while maintaining functionality, safety, and cost-effectiveness.</p></body></html><!--EndFragment-->
-</body>
-</html>
+Embodied energy is the total energy required to manufacture and process materials used in the prototype. It is used to evaluate the environmental impact of the system.
+
+### Material-wise Embodied Energy
+
+| Sl. No | Material | Quantity | Volume (m³) | Unit Embodied Energy (MJ/m³) | Total Embodied Energy (MJ) |
+|--------|----------|----------|-------------|------------------------------|---------------------------|
+| 1 | Acrylic Sheet | 1 | 0.016753 | 117 | 1.9601 |
+| 2 | Stud (8 mm) | 2 | 0.00003024 | 150 | 0.0045 |
+| 3 | Foam Sheet | 1 | 0.002961 | 180 | 0.5324 |
+| 4 | Nylon Rod | 1 | 0.00006072 | 200 | 0.0060 |
+| 5 | Nut & Bolt Assembly | 30 | 4.254 × 10⁻⁵ | 240 | 0.0128 |
+
+### Total Embodied Energy
+
+| Parameter | Value |
+|------------|--------|
+| Total Embodied Energy | **2.5159 MJ** |
+
+---
+
+## 2. Alternative Material Analysis
+
+To improve sustainability, alternative eco-friendly materials are considered.
+
+| Existing Material | Alternative Material | Energy Reduction (%) |
+|------------------|---------------------|----------------------|
+| Acrylic Sheet | Recycled Plastic | 36% |
+| Stud | Aluminum | 5% |
+| Foam Sheet | Cork Board | 37.5% |
+| Nylon Rod | Recycled Aluminum | 25% |
+| Nut & Bolt | Stainless Steel | 66.6% |
+
+### Average Reduction
+
+| Parameter | Value |
+|------------|--------|
+| Overall Embodied Energy Reduction | **34%** |
+
+---
+
+## 3. Reduced Embodied Energy Calculation
+
+| Parameter | Value |
+|------------|--------|
+| Original Embodied Energy | 2.5159 MJ |
+| Reduction Factor | 34% |
+| Energy Saved | 0.8553 MJ |
+| Final Embodied Energy | **1.6606 MJ** |
+
+---
+
+## 4. Power Consumption Analysis
+
+### Component-wise Power Consumption
+
+| Component | Voltage (V) | Current (A) | Power (W) |
+|------------|------------|-------------|-----------|
+| ESP32 | 5 | 0.25 | 1.25 |
+| IR Sensor | 5 | 0.02 | 0.10 |
+| DHT11 Sensor | 5 | 0.0025 | 0.0125 |
+| Wi-Fi Module | 5 | 0.30 | 1.50 |
+| DC Motor (60 RPM) | 12 | 0.50 | 6.00 |
+
+### Total Power Consumption
+
+| Parameter | Value |
+|------------|--------|
+| Total Power | **8.86 W (~9 W)** |
+
+---
+
+## 5. Sustainability Summary
+
+### Environmental Impact
+
+| Parameter | Observation |
+|------------|------------|
+| Material Recyclability | High (Acrylic, Aluminum, Nylon) |
+| Energy Consumption | Low (≈ 9 W) |
+| Embodied Energy | 2.5159 MJ |
+| Optimized Embodied Energy | 1.66 MJ |
+
+---
+
+### Economic Sustainability
+
+| Factor | Benefit |
+|--------|--------|
+| Material Cost | Low-cost acrylic and nylon |
+| Electronics Cost | ESP32 and sensors are affordable |
+| Maintenance | Minimal |
+
+---
+
+### Social Sustainability
+
+| Factor | Benefit |
+|--------|--------|
+| Baby Safety | Improved monitoring |
+| Parental Assistance | Telegram notifications |
+| Automation | Reduces manual effort |
+
+---
+
+## 6. Final Conclusion
+
+| Parameter | Result |
+|------------|--------|
+| Original Embodied Energy | 2.5159 MJ |
+| Optimized Embodied Energy | 1.6606 MJ |
+| Reduction Achieved | 34% |
+| Power Consumption | ~9 W |
+
+---
+
+### Final Statement
+
+The Smart Baby Monitoring and Safety Cradle demonstrates an energy-efficient and environmentally responsible design. The system achieves a significant reduction in embodied energy (34%) through alternative material selection while maintaining functional performance and structural integrity.
