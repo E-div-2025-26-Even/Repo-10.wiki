@@ -1,110 +1,164 @@
-# Engineering Design – ED2 (Concept Development)
+# Smart Baby Monitoring Cradle System
 
-Engineering Design 2 focuses on generating and comparing multiple design alternatives for the **Smart Baby Cradle**.  
-Structured design tools such as **Function Trees, Morphological Charts, and Concept Design Tables** are used to systematically explore possible solutions.
+## Activity 1: Functions from User Perspective and Designer Perspective
 
----
-
-# 1. Function Tree
-
-A **Function Tree** breaks down the main function of a system into smaller sub-functions.  
-This helps engineers understand the key functional requirements of the system before generating design concepts.
-
-### Main System Function
-**Smart Baby Cradle – Baby Monitoring & Safety System**
-
----
-
-### Functional Breakdown
-
-| Primary Function | Sub Function | Description |
-|---|---|---|
-| Monitor Baby | Camera monitoring | Allows visual monitoring of the baby |
-| Monitor Baby | Microphone sound monitoring | Detects baby crying or sounds |
-| Monitor Baby | Motion sensor monitoring | Detects movement of the baby |
-| Monitor Baby | Temperature sensor monitoring | Monitors surrounding temperature |
-| Cradle Safety | Safety harness | Secures the baby safely inside the cradle |
-| Cradle Safety | Safety side rails | Prevents the baby from falling |
-| Cradle Safety | Auto stop function | Stops cradle motion in unsafe conditions |
-| Cradle Safety | Lock mechanism | Locks cradle when rocking is not required |
+| S.No | Functions from User Perspective | Functions from Designer Perspective |
+|-------|--------------------------------|------------------------------------|
+| 1 | Cradle should rock smoothly | Design safe rocking mechanism with controlled amplitude and frequency |
+| 2 | Baby comfort and safety | Use sturdy frame, soft cushioning, and safety locks |
+| 3 | Automatic rocking when baby cries | Integrate microphone sensor and motor control logic |
+| 4 | Easy operation | Provide simple user interface or mobile app |
+| 5 | Affordable product | Optimize components for cost-effectiveness |
+| 6 | Portable and lightweight | Use lightweight materials and detachable frame |
+| 7 | Monitor baby environment | Add temperature and humidity sensors |
+| 8 | Receive notifications remotely | Integrate GSM/IoT module for alerts |
+| 9 | Quiet operation | Select low-noise motors and damping materials |
+| 10 | Backup during power failure | Include battery backup and safe power supply |
+| 11 | Adjustable rocking speed | Motor control with user settings |
+| 12 | Easy maintenance | Modular design for component replacement |
+| 13 | Reliable operation | Use high-quality mechanical and electronic parts |
+| 14 | Safe operation | Thermal protection and fail-safe logic |
+| 15 | Attractive design | Ergonomic cradle aesthetics |
+| 16 | Smart connectivity | IoT integration with mobile application |
+| 17 | Baby entertainment | Lullaby music and soft lighting |
+| 18 | Easy assembly | Simple joints and clear instructions |
+| 19 | Long service life | Robust design and quality materials |
 
 ---
 
-### Function Tree Diagram
+# Activity 3: Morphological Chart
 
-
-The function tree helps identify the **major functional requirements of the cradle before generating design solutions.**
-
----
-
-# 2. Morphological Chart
-
-The **Morphological Chart** lists possible design options (means) for each sub-function of the smart baby cradle.
-
-| Serial No | Sub Function | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
-|---|---|---|---|---|---|
-| 1 | Automated rocking motion | Motorized rocking mechanism | Manual rocking | Pendulum mechanism | Gear linkage rocking |
-| 2 | Safety features | Safety harness | Safety side rails | Auto stop function | Lock mechanism |
-| 3 | Soothing feature | Music player | Vibration mechanism | Sound + vibration combination | Nature sound generator |
-| 4 | Frame work | Wood frame | Metal frame | Plastic frame | Aluminium frame |
-| 5 | Rocking mechanism | Four bar linkage mechanism | Swing gear mechanism | Pendulum system | Slider crank mechanism |
-| 6 | Baby monitoring | Camera monitoring | Microphone sound monitoring | Motion sensor monitoring | Temperature sensor monitoring |
-
-The morphological chart helps engineers **systematically explore multiple design solutions for each function.**
+| S.No | Sub Function | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
+|-------|-------------|--------|--------|--------|--------|
+| 1 | Automated Rocking Motion | Motorized Rocking Mechanism | Manual Rocking | Pendulum Mechanism | Gear Linkage Rocking |
+| 2 | Safety Features | Safety Harness | Safety Side Rails | Auto Stop Function | Lock Mechanism |
+| 3 | Soothing Feature | Automatic Rocking Cradle | Vibration Mechanism | Sound + Vibration Combination | Nature Sound Generator |
+| 4 | Framework | Acrylic Frame | Metal Frame | Plastic Frame | Aluminium Frame |
+| 5 | Rocking Mechanism | Four-Bar Linkage Mechanism | Swing Gear Mechanism | Pendulum System | Slider-Crank Mechanism |
+| 6 | Baby Monitoring | Temperature Sensor + IR Sensor Monitoring | Microphone Sound Monitoring | Motion Sensor Monitoring | Camera Monitoring |
+| 7 | Control Unit | ESP32 Controller | Arduino Uno | Raspberry Pi | NodeMCU |
 
 ---
 
-# 3. Concept Design Chart
+# Concept Design
 
-Using the morphological chart, four different design concepts were generated by combining different solutions.
-
-| Sub Function | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
-|---|---|---|---|---|
-| Automated rocking motion | Motorized rocking mechanism | Manual rocking | Pendulum rocking | Gear linkage rocking |
-| Safety features | Safety harness | Safety side rails | Auto stop function | Lock mechanism |
-| Soothing feature | Music player | Vibration mechanism | Sound + vibration | Nature sound generator |
-| Frame work | Plastic frame | Metal frame | Aluminium frame | Wooden frame |
-| Rocking mechanism | Four bar linkage mechanism | Swing gear mechanism | Pendulum mechanism | Slider crank mechanism |
-| Baby monitoring | Sound monitoring | Camera monitoring | Motion sensor monitoring | Temperature sensor monitoring |
-
-This chart allows engineers to **compare different combinations of design solutions.**
+| Concept 1 | Concept 2 | Concept 3 | Concept 4 |
+|------------|------------|------------|------------|
+| Motorized Rocking Mechanism | Manual Rocking | Pendulum Rocking | Gear Linkage Rocking |
+| Safety Harness | Safety Side Rails | Auto Stop Function | Lock Mechanism |
+| Automatic Rocking Motion | Vibration Mechanism | Sound + Vibration | Nature Sound Generator |
+| Acrylic Frame | Metal Frame | Aluminium Frame | Plastic Frame |
+| Four-Bar Linkage Mechanism | Swing Gear Mechanism | Pendulum Mechanism | Slider-Crank Mechanism |
+| IR Sensor + Temperature Sensor Monitoring | Camera Monitoring | Motion Sensor Monitoring | Sound Monitoring |
+| ESP32 | Arduino Uno | NodeMCU | Raspberry Pi |
 
 ---
 
-# 4. Selected Concept
+# Selected Concept: Concept 1
 
-After evaluating the different design concepts, **Concept 1** was selected as the final design.
+### Features
+- Motorized rocking mechanism
+- Safety harness
+- Automatic rocking motion
+- Acrylic frame
+- Four-bar linkage mechanism
+- IR sensor and temperature monitoring
+- ESP32 controller
 
-| Sub Function | Selected Solution |
-|---|---|
-| Automated rocking motion | Motorized rocking mechanism |
-| Safety features | Safety harness |
-| Soothing feature | Music player |
-| Frame work | Plastic frame |
-| Rocking mechanism | Four bar linkage mechanism |
-| Baby monitoring | Sound monitoring |
-
----
-
-# Reason for Selection
-
-Concept 1 was selected because:
-
-- It provides **automatic rocking motion** using a motorized mechanism.
-- A **safety harness** ensures infant protection.
-- A **music player** provides soothing comfort for the baby.
-- A **plastic frame** makes the cradle lightweight and portable.
-- The **four-bar linkage mechanism** provides smooth rocking motion.
-- **Sound monitoring** helps detect baby crying and activate the cradle automatically.
+### Advantages
+- Fully automatic operation
+- Real-time baby monitoring
+- IoT-enabled system
+- Adjustable rocking speed
+- Safe and comfortable design
+- Low power consumption
+- Easy integration of sensors and actuators
 
 ---
 
-# Learning Outcome
+# Functional Block Diagram
 
-Through ED2 we learned:
+```text
+                    SMART BABY MONITORING CRADLE SYSTEM
 
-- How to analyze product functions using a **Function Tree**
-- How to generate multiple design alternatives using a **Morphological Chart**
-- How to combine different solutions to form **design concepts**
-- How engineers evaluate and select the **most suitable concept**
-- The importance of **structured design tools in engineering design**
+┌─────────────────────┐
+│     USER INPUT      │
+├─────────────────────┤
+│ • Start/Stop System │
+│ • Set Rocking Speed │
+│ • Mobile App Input  │
+│ • Monitor Status    │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
+│   CONTROL SYSTEM    │
+├─────────────────────┤
+│ • ESP32 Controller  │
+│ • Process Commands  │
+│ • Control Motor     │
+│ • Read Sensors      │
+│ • Safety Checks     │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
+│ ROCKING MECHANISM   │
+├─────────────────────┤
+│ • DC Geared Motor   │
+│ • Four-Bar Linkage  │
+│ • Automatic Rocking │
+│ • Speed Control     │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
+│ BABY MONITORING     │
+├─────────────────────┤
+│ • IR Sensor         │
+│ • Temperature Sensor│
+│ • Cry Detection     │
+│ • Motion Detection  │
+└──────────┬──────────┘
+           │
+           ▼
+┌─────────────────────┐
+│ ALERT & SAFETY UNIT │
+├─────────────────────┤
+│ • Mobile Alerts     │
+│ • Auto Rocking      │
+│ • Safety Lock       │
+│ • Battery Backup    │
+└─────────────────────┘
+```
+
+---
+
+# Final System Configuration
+
+## Hardware Components
+- ESP32 Microcontroller
+- L298N Motor Driver
+- DC Geared Motor
+- IR Sensor
+- DHT11/DHT22 Temperature Sensor
+- Microphone Sensor
+- Battery Backup Unit
+- Wi-Fi/IoT Module
+- Four-Bar Linkage Mechanism
+- Safety Harness
+
+## Key Features
+- Automatic rocking when baby cries
+- Temperature monitoring
+- Motion detection
+- Mobile notification system
+- Adjustable rocking speed
+- IoT-based remote monitoring
+- Safe and comfortable cradle design
+- Battery backup support
+- Low power consumption
+- Emergency safety protection
+
+## Project Outcome
+The Smart Baby Monitoring Cradle System provides automatic soothing, environmental monitoring, and remote notifications to assist parents in ensuring the comfort and safety of their baby. The integration of ESP32, sensors, and an automated rocking mechanism makes the system reliable, efficient, and user-friendly.
