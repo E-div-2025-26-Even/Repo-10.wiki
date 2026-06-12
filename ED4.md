@@ -1,72 +1,141 @@
+# TEAM NUMBER - 10
+
 # Product Architecture
 
-Product architecture helps in dividing the complete system into smaller subsystems and understanding how these subsystems interact with each other.
+---
 
-For the **Smart Baby Cradle**, the system is divided into the following three subsystems.
+# Activity 2.1 : Functional Clustering
+
+## SMART BABY MONITORING AND SAFETY CRADLE
+
+### 1. Baby Monitoring System
+- Detect baby presence using IR sensor
+- Monitor surrounding temperature
+- Check baby status continuously
+- Send sensor data to ESP32
+- Detect absence of baby
+
+### 2. Control System (ESP32)
+- Process sensor inputs
+- Compare temperature with threshold value
+- Control DC motor operation
+- Execute rocking logic
+- Manage notification system
+
+### 3. Rocking Mechanism
+- Start cradle rocking
+- Drive DC motor
+- Operate four-bar linkage mechanism
+- Generate smooth rocking motion
+- Stop rocking when conditions are not met
+
+### 4. Comfort & Safety System
+- Provide soothing rocking motion
+- Auto-stop function
+- Ensure baby comfort
+- Prevent unnecessary operation
+- Maintain cradle stability
+
+### 5. Parent Notification System
+- Send mobile notifications
+- Notify cradle status (Rocking/Still)
+- Alert high temperature condition
+- Provide real-time monitoring updates
+- Enable remote supervision
 
 ---
 
-## 1. Subsystem List
+# Activity 2.2 : Subsystem List
 
-| Sl. No. | Subsystem |
-|---|---|
-| 1 | Rocking Mechanism Subsystem |
-| 2 | Safety & Monitoring Subsystem |
-| 3 | Frame & Support Subsystem |
+| SL. No. | Subsystem |
+|----------|-----------|
+| 1 | Baby Monitoring & Control Subsystem |
+| 2 | Rocking Mechanism Subsystem |
+| 3 | Parent Notification Subsystem |
 
 ---
 
-## 2. Interaction Details
+# Activity 3 : Interaction Details
 
-The interaction between subsystems is analyzed based on three criteria:
-
-- **Spatial Interaction** – whether subsystems are physically connected
-- **Data Interaction** – whether information/signals are exchanged
-- **Material Interaction** – whether subsystems are materially or structurally related
-
-### Subsystem 1 Interactions
+## Subsystem 1 (Baby Monitoring & Control Subsystem)
 
 | Interaction Type | Subsystem 2 | Subsystem 3 |
-|---|---|---|
+|------------------|-------------|-------------|
 | Spatial | YES | YES |
-| Data | YES | NO |
-| Material | YES | YES |
+| Data | YES | YES |
+| Material | NO | NO |
 
-### Subsystem 2 Interactions
+### Explanation
+- Spatial Interaction: Physical placement and connectivity with other subsystems.
+- Data Interaction: Sensor readings and control signals exchanged.
+- Material Interaction: No physical material transfer.
+
+---
+
+## Subsystem 2 (Rocking Mechanism Subsystem)
 
 | Interaction Type | Subsystem 1 | Subsystem 3 |
-|---|---|---|
-| Spatial | YES | YES |
+|------------------|-------------|-------------|
+| Spatial | YES | NO |
 | Data | YES | NO |
-| Material | YES | YES |
+| Material | YES | NO |
 
-### Subsystem 3 Interactions
+### Explanation
+- Spatial Interaction: Mounted and connected to the control subsystem.
+- Data Interaction: Receives motor control commands from ESP32.
+- Material Interaction: Mechanical linkage transfers motion within the subsystem.
+
+---
+
+## Subsystem 3 (Parent Notification Subsystem)
 
 | Interaction Type | Subsystem 1 | Subsystem 2 |
-|---|---|---|
-| Spatial | YES | YES |
-| Data | NO | NO |
-| Material | YES | YES |
+|------------------|-------------|-------------|
+| Spatial | YES | NO |
+| Data | YES | NO |
+| Material | NO | NO |
+
+### Explanation
+- Spatial Interaction: Connected through ESP32 and communication module.
+- Data Interaction: Receives status and alert information from monitoring subsystem.
+- Material Interaction: No material transfer involved.
 
 ---
 
-## 3. Interpretation
+# Final Product Architecture Summary
 
-From the interaction analysis:
+## Subsystem 1: Baby Monitoring & Control
+**Functions**
+- Sense baby presence
+- Monitor temperature
+- Process sensor data
+- Control cradle operation
 
-- The **Rocking Mechanism Subsystem** interacts strongly with the **Safety & Monitoring Subsystem** because monitoring signals may influence the rocking action.
-- The **Frame & Support Subsystem** provides structural support to both other subsystems.
-- The frame subsystem does not directly exchange data, but it is spatially and materially connected to the full system.
+## Subsystem 2: Rocking Mechanism
+**Functions**
+- Generate rocking motion
+- Operate four-bar linkage
+- Provide smooth cradle movement
 
-This subsystem architecture helps in understanding how the cradle is organized into smaller functional units and how these units work together.
+## Subsystem 3: Parent Notification
+**Functions**
+- Send alerts
+- Provide status updates
+- Enable remote monitoring
 
----
+### System Flow
 
-## 4. Learning Outcome
+Baby Monitoring Sensors
+→ ESP32 Controller
+→ Rocking Mechanism
 
-Through product architecture analysis, we learned:
+ESP32 Controller
+→ Parent Notification System
+→ Mobile Application/User
 
-- How to divide a product into meaningful subsystems
-- How to identify interactions between subsystems
-- The importance of spatial, data, and material interactions in engineering design
-- How subsystem architecture improves system understanding and design planning
+This architecture ensures:
+- Enhanced baby safety
+- Automatic cradle operation
+- Real-time parent monitoring
+- Reliable subsystem interaction
+- Easy implementation using standard components
