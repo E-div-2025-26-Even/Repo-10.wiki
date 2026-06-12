@@ -1,15 +1,99 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Motor Selection and Adapter Selection</h1><h2>Motor Selection</h2><p>The cradle motion is achieved using a four-bar linkage mechanism driven by a 60 RPM DC geared motor. The motor was selected based on the load acting on the cradle and the torque required to produce smooth oscillatory motion.</p><h3>Given Data</h3><ul><li><p>Mass of cradle assembly = 2.5 kg</p></li><li><p>Gravitational acceleration = 9.81 m/s²</p></li><li><p>Crank radius = 25 mm = 0.025 m</p></li><li><p>Factor of Safety (FOS) = 1.5</p></li></ul><h3>Force Calculation</h3><p>Weight of cradle assembly:</p><p>W = m × g</p><p>W = 2.5 × 9.81</p><p>W = 24.53 N</p><p>Considering approximately 20% of the load contributes to the oscillating motion,</p><p>F = 0.2 × 24.53</p><p>F = 4.91 N</p><h3>Torque Calculation</h3><p>Torque required:</p><p>T = F × r</p><p>T = 4.91 × 0.025</p><p>T = 0.123 N·m</p><p>Applying Factor of Safety:</p><p>Tdesign = 0.123 × 1.5</p><p>Tdesign = 0.185 N·m</p><h3>Selected Motor</h3>
-Parameter | Value
--- | --
-Motor Type | DC Geared Motor
-Rated Speed | 60 RPM
-Operating Voltage | 12 V
-Rated Current | 500 mA
-Available Torque | 0.3 N·m
-Required Torque | 0.185 N·m
+# 7. Motor Selection and Adapter Calculations
 
-<p>A 12 V, 2 A DC adapter is selected since it can safely supply the required current for the ESP32, sensors, communication module, and motor while ensuring reliable operation.</p></body></html><!--EndFragment-->
-</body>
-</html>
+## 7.1 Motor Selection
+
+### Assumptions
+
+Weight of cradle assembly = 1.5 kg
+
+Distance from linkage pivot to center of load = 0.08 m
+
+Gravitational acceleration = 9.81 m/s²
+
+### Torque Calculation
+
+F = m × g
+
+F = 1.5 × 9.81
+
+F = 14.715 N
+
+T = F × d
+
+T = 14.715 × 0.08
+
+T = 1.177 Nm
+
+Required Torque ≈ 1.2 Nm
+
+### Selected Motor
+
+12V DC Geared Motor
+
+Typical Torque = 2 Nm
+
+Since,
+
+2 Nm > 1.2 Nm
+
+Therefore, the selected motor can safely drive the Four-Bar Linkage Mechanism and provide smooth rocking motion for the cradle.
+
+---
+
+## 7.2 Motor Driver Selection
+
+### Selected Driver
+
+L298N Motor Driver
+
+### Reasons for Selection
+
+- Compatible with ESP32.
+- Supports bidirectional motor control.
+- Easy PWM speed control.
+- Low-cost and readily available.
+- Suitable for DC motor applications.
+
+---
+
+## 7.3 Adapter Selection Calculation
+
+### Component Power Requirements
+
+| Component | Voltage | Current |
+|------------|----------|----------|
+| DC Geared Motor | 12 V | 1.0 A |
+| ESP32 | 5 V | 0.25 A |
+| IR Sensor | 5 V | 0.02 A |
+| DHT11 Sensor | 5 V | 0.01 A |
+| L298N Driver | 5 V | 0.10 A |
+
+### Total Current Requirement
+
+I = 1.0 + 0.25 + 0.02 + 0.01 + 0.10
+
+I = 1.38 A
+
+### Adding 25% Safety Margin
+
+Required Current
+
+= 1.38 × 1.25
+
+= 1.73 A
+
+### Selected Adapter
+
+12V, 2A DC Adapter
+
+Since,
+
+2A > 1.73A
+
+The selected adapter is sufficient to power the complete Smart Baby Monitoring and Safety Cradle system safely and reliably.
+
+---
+
+## Conclusion
+
+A 12V DC Geared Motor with a torque rating of 2 Nm and an L298N Motor Driver were selected for the rocking mechanism. A 12V, 2A adapter is sufficient to power the ESP32, sensors, motor driver, and DC motor while maintaining a safe operating margin.
