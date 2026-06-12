@@ -2,7 +2,7 @@
 
 ## 8.1 Prototype Development Stages
 
-The Smart Baby Monitoring and Safety Cradle was developed through multiple implementation stages. The development process included fabrication of the acrylic frame, assembly of the Four-Bar Linkage Mechanism, integration of electronic components, and testing of the complete automated monitoring and rocking system.
+The Smart Baby Monitoring and Safety Cradle was developed through multiple stages including frame fabrication, circuit implementation, system integration, and final testing.
 
 ---
 
@@ -12,116 +12,85 @@ The Smart Baby Monitoring and Safety Cradle was developed through multiple imple
 
 ### Description
 
-- Fabrication of the acrylic frame structure.
-- Assembly of the side supports and base.
-- Installation of mounting points for the linkage mechanism.
-- Verification of overall dimensions and stability.
-- Preparation of the cradle structure for further integration.
+- Fabrication of the acrylic frame.
+- Construction of the cradle base structure.
+- Installation of support members.
+- Preparation for mechanism integration.
+- Verification of dimensions and stability.
 
 ---
 
-## Sprint 2 – Mechanical Assembly and Four-Bar Linkage Development
+## Sprint 2 – Circuit Design and Hardware Connections
 
 <img width="1200" height="1600" alt="Sprint 2" src="https://github.com/user-attachments/assets/cee2acdb-fd2e-47e2-b03b-91515e3c1605" />
 
 ### Description
 
-- Fabrication and assembly of the Four-Bar Linkage Mechanism.
-- Installation of acrylic links, nylon rods, and ball bearings.
-- Connection of linkage components to the cradle frame.
-- Verification of smooth rocking motion.
-- Testing of linkage movement and structural stability.
-- Preparation of the mechanism for motor integration.
+- Implementation of ESP32-based control circuit.
+- Interfacing of IR sensor for baby presence detection.
+- Integration of DHT11 temperature sensor.
+- Connection of L298N motor driver.
+- Wiring and testing of DC motor control.
+- Verification of sensor readings and communication.
 
 ---
 
-## Sprint 3 – Electronics Integration and System Testing
+## Sprint 3 – Assembly and Integration of Mechanical and Electronic Components
 
 <img width="1600" height="1200" alt="Sprint 3" src="https://github.com/user-attachments/assets/6267ec0f-fbb4-41b9-a591-3adc397decef" />
 
 ### Description
 
-- Integration of ESP32 microcontroller.
-- Installation of IR sensor for baby presence detection.
-- Installation of DHT11 temperature sensor.
-- Connection of L298N motor driver and DC motor.
-- Wiring and testing of all electronic components.
-- Verification of sensor readings and motor operation.
+- Integration of electronic components with the cradle structure.
+- Mounting of DC motor onto the Four-Bar Linkage Mechanism.
+- Installation of ESP32, sensors, and motor driver.
+- System-level testing of rocking motion.
+- Verification of complete functionality.
 
 ---
 
 ## Final Prototype – Smart Baby Monitoring and Safety Cradle
 
-<img width="1200" height="1600" alt="Final Project" src="https://github.com/user-attachments/assets/7db666ed-746f-47e2-b03b-91515e3c1605" />
+<img width="1200" height="1600" alt="Final Project" src="https://github.com/user-attachments/assets/7db666ed-746f-47d5-bef2-a674fb53b70b" />
 
 ### Description
 
 The final prototype consists of:
 
 - ESP32 Microcontroller
-- IR Sensor for baby presence detection
+- IR Sensor
 - DHT11 Temperature Sensor
-- DC Motor for rocking operation
 - L298N Motor Driver
+- DC Motor
 - Four-Bar Linkage Mechanism
 - Acrylic Frame Structure
 - Telegram Notification System
 
-The prototype automatically monitors the baby and surrounding temperature. When the baby is detected and the temperature exceeds the threshold value, the cradle starts rocking automatically and a Telegram notification is sent to the parents.
+The system automatically detects baby presence and monitors surrounding temperature. When the baby is present and the temperature exceeds the predefined threshold value, the cradle starts rocking automatically and a Telegram notification is sent to parents.
 
 ---
 
 ## Working of the Prototype
 
-### Step 1: Baby Detection
-
-The IR sensor continuously monitors the cradle and detects the presence of the baby.
-
-### Step 2: Temperature Monitoring
-
-The DHT11 sensor measures the surrounding temperature and sends data to the ESP32.
-
-### Step 3: Decision Making
-
-The ESP32 processes the sensor inputs and compares the temperature with the predefined threshold value.
-
-### Step 4: Automatic Rocking
-
-If:
-
-- Baby is Present
-- Temperature > Threshold
-
-Then:
-
-- DC Motor is activated.
-- Four-Bar Linkage Mechanism generates smooth rocking motion.
-- Telegram notification is sent to parents.
-
-### Step 5: Idle Condition
-
-If:
-
-- Baby is not present
-
-OR
-
-- Temperature is below threshold
-
-Then:
-
-- Cradle remains stationary.
-- System continues monitoring.
+1. IR sensor detects the presence of the baby.
+2. DHT11 sensor measures ambient temperature.
+3. ESP32 processes sensor inputs.
+4. If baby is present and temperature exceeds the threshold value:
+   - DC motor starts.
+   - Four-Bar Linkage Mechanism rocks the cradle.
+   - Telegram notification is sent to parents.
+5. If the baby is absent or temperature is below threshold:
+   - Cradle remains stationary.
+6. The system continuously monitors the conditions and updates the user.
 
 ---
 
 ## Advantages of the Developed Prototype
 
 - Automatic baby monitoring.
-- Real-time temperature monitoring.
+- Real-time temperature sensing.
 - Smooth rocking using Four-Bar Linkage Mechanism.
-- Wireless parent notification through Telegram.
-- Lightweight and portable acrylic structure.
-- Low-cost and easy-to-fabricate design.
+- Telegram-based parent notifications.
+- Low-cost implementation.
+- Lightweight and portable design.
 - Improved infant comfort and safety.
-- Reduced parental intervention.
